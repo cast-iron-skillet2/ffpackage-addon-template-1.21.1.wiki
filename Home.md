@@ -9,11 +9,20 @@ To create your own custom animatronic suits, first you need to register the anim
 ```java
 // The registry for suits
     public static final DeferredRegister<AnimatronicSuit> SUITS =
-            DeferredRegister.create(FFPRegistries.SUIT_REGISTRY, FFPExample.MODID);
+            DeferredRegister.create(FFPRegistries.SUIT_REGISTRY, "your mod ID here");
 
     // Here's where you register your suits, first you define the model like so, and then you register
     // the normal, damaged, and withered textures, for the withering system the suits have
-    public static final Supplier<AnimatronicSuit> BAG_FREDDY_SUIT = SUITS.register("bag_freddy_suit", () ->
-            new AnimatronicSuit(new BAGFreddySuitModel<>(BAGFreddySuitModel.createBodyLayer().bakeRoot()),
-                    FFPExample.resource("textures/model/bag_freddy.png"), FFPExample.resource("textures/model/bag_freddy.png"), FFPExample.resource("textures/model/bag_freddy.png")));
+    public static final Supplier<AnimatronicSuit> EXAMPLE_SUIT = SUITS.register("example_suit", () ->
+            new AnimatronicSuit(new ExampleSuitModel<>(ExampleSuitModel.createBodyLayer().bakeRoot()),
+                    FFPExample.resource("textures/model/example_suit.png"), FFPExample.resource("textures/model/example_suit_damaged.png"), FFPExample.resource("textures/model/example_suit_withered.png")));
+```
+
+And now you can create your plush suit items using the suit registry
+
+```java
+    // Example registries for suit head
+    public static final DeferredItem<Item> EXAMPLE_SUIT_HEAD = register("example_suit_head", () ->
+            new PlushSuitItem(ExampleSuitRegistry.EXAMPLE_SUIT, "Your armor materials here",
+                    ArmorItem.Type.HELMET, new Item.Properties()));
 ```
