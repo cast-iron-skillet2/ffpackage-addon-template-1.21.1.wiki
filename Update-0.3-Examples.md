@@ -41,3 +41,8 @@ Once you have your plush suit item class, you can now register your suit item pi
             new ExampleSuitItem(ExampleSuitRegistry.EXAMPLE_SUIT, ExampleArmorMaterials.EXAMPLE_SUIT,
                     ArmorItem.Type.HELMET, new Item.Properties()));
 ```
+### Custom Catalog Tabs
+-----
+
+### Custom Catalog Shops
+-----
