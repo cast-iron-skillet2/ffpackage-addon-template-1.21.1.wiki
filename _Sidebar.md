@@ -11,7 +11,7 @@
 <details>
 <summary>Update 0.2 Documentation</summary>
 
-- [Custom Plush Suits](https://github.com/cast-iron-skillet2/ffpackage-addon-template-1.21.1/wiki/Update-0.2-Examples#custom-plush-suits)
+- [Custom Plush Suits](https://github.com/cast-iron-skillet2/ffpackage-addon-template-1.21.1/wiki/Update-0.2-Examples)
 
 </details>
 
