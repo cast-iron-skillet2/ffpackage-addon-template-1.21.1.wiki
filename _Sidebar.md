@@ -2,7 +2,7 @@
 <details>
 <summary>Update 0.5 Documentation</summary>
 
-- [Showtape Creation](https://github.com/cast-iron-skillet2/ffpackage-addon-template-1.21.1/wiki/Update-0.5-Examples)
+- [Showtape Creation](https://github.com/cast-iron-skillet2/ffpackage-addon-template-1.21.1/wiki/Showtape-Creation)
 
 </details>
 
