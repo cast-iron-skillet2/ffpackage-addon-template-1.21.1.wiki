@@ -10,7 +10,7 @@ Showtapes are an important part of the mods animatronics, luckily, you can easil
   "length_in_seconds": 245.0,
   // The lang entry for your showtape name
   "name": {
-    "translate": "showtape.pack_id.showtape_name
+    "translate": "showtape.pack_id.showtape_name"
   },
 
   // Special bits, used for stuff like sconces, spotlights, etc
