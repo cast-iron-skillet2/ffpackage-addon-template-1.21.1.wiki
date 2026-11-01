@@ -11,7 +11,7 @@ Showtapes are an important part of the mods animatronics, luckily, you can easil
   // The lang entry for your showtape name
   "name": {
     "translate": "showtape.pack_id.showtape_name
-  }
+  },
 
   // Special bits, used for stuff like sconces, spotlights, etc
   "special": [],
