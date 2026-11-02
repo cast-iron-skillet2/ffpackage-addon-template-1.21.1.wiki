@@ -31,7 +31,10 @@ Showtape files are created with the Showtime Programmer block, found in the oper
 
 In the programmer menu, there's a list of numbers next to number boxes on the left of the screen under "Movement Bits". The numbers beside the number box are the number keys on your keyboard, and the numbers inside of the number boxes are bits that the animatronic you're programming will respond to. For example, if you have the number key 5 set to the bit 1, pressing the number key 5 while recording will cause the animatronic to lean forwards.
 
-WIPWIPWIPWIPWIPWIPWIPWIP
+The list to the right of the movement bits, titled "Special Bits" are the bits that get sent to the Redstone Bit Converters. These are the same as movement bits, pressing a key will make the corresponding bit converter activate. Special bits can be programmed in any way, and you're not limited to using the mods built-in showtape setup with them!
+
+Below is a video guide to help!
+
 
 
 ***
