@@ -3,7 +3,7 @@
 # Creating a custom Showtape
 To get started, you need a custom Resource Pack and Data pack. You can either make these from scratch, or use these templates: 
 
-[Showtape Example Packs.zip](https://github.com/user-attachments/files/34252772/Showtape.Example.Packs.zip)
+[Showtape Example Packs.zip](https://github.com/user-attachments/files/34258234/Showtape.Example.Packs.zip)
 
 ***
 
