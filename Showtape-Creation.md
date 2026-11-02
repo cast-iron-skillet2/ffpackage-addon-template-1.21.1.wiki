@@ -83,3 +83,14 @@ Replace "showtape.mod_id.showtape_name" with "showtape.pack_id.{SHOWTAPE_NAME}".
 ```
 ## Putting the Showtape in my world
 Now that you have everything set up, put your custom resource pack in your `resourcepacks` folder (Or drag and drop it into the resource pack menu) and enable it. Put your custom data pack in your worlds `datapacks` and, while in the world, run the command `/datapack enable {YOUR_CUSTOM_DATAPACK}`! And finally, your custom showtape should now appear in the "writer" menu on the Fazbear Workstation!
+
+## Extra resources
+### Data pack tutorial:
+
+https://www.youtube.com/watch?v=E0BLq5Ll37c
+
+https://minecraft.wiki/w/Tutorial:Creating_a_data_pack
+
+### Resource pack tutorial:
+
+https://minecraft.wiki/w/Tutorial:Creating_a_resource_pack
