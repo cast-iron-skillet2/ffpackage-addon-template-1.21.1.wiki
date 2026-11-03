@@ -11,6 +11,9 @@ Before anything else, you need the showtape music. Grab an audio of your choice,
 
 ```json
 {
+  // Make sure you remove these comments before trying it out in-game!
+  // Otherwise your resource pack will fail
+
   // Name of your showtape
   "showtape.{SHOWTAPE_NAME}": {
     "sounds": [
