@@ -5,6 +5,17 @@ To get started, you need a custom Resource Pack and Data pack. You can either ma
 
 [Showtape Example Packs.zip](https://github.com/user-attachments/files/34258234/Showtape.Example.Packs.zip)
 
+If you are new to creating data packs and resource packs, please use the following guides.
+### Data pack tutorial:
+
+https://www.youtube.com/watch?v=E0BLq5Ll37c
+
+https://minecraft.wiki/w/Tutorial:Creating_a_data_pack
+
+### Resource pack tutorial:
+
+https://minecraft.wiki/w/Tutorial:Creating_a_resource_pack
+
 ***
 
 Before anything else, you need the showtape music. Grab an audio of your choice, make sure it's .ogg! (If its not, use a program like Audacity to convert it to .ogg) And make sure the audio channel is "mono", not "stereo". (Again, you can use Audacity to save it as mono) Place the audio file in your resource packs `assets/pack_id/sounds/showtape/{AUDIO_FILE}` directory! Now, create a `sounds.json` file in your resource packs `assets/pack_id/` directory. In the sounds.json file, paste this in. (Or modify the variables if you're using the template pack)
